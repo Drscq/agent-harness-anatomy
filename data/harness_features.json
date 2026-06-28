@@ -1,0 +1,150 @@
+{
+  "products": [
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "vendor": "Anthropic",
+      "surfaces": ["terminal", "IDE", "desktop", "web"],
+      "features": {
+        "instruction_files": {
+          "rating": "strong",
+          "evidence": "Supports CLAUDE.md, .claude/rules, AGENTS.md, user-level rules, and organization-wide instructions.",
+          "sources": ["claude-code-memory"]
+        },
+        "context_assembly": {
+          "rating": "strong",
+          "evidence": "Public docs describe fresh context windows, project memory loading, context-window exploration, and prompt caching.",
+          "sources": ["claude-code-overview", "claude-code-memory"]
+        },
+        "tool_protocol": {
+          "rating": "strong",
+          "evidence": "The product reads codebases, edits files, runs commands, and integrates with development tools.",
+          "sources": ["claude-code-overview"]
+        },
+        "memory": {
+          "rating": "strong",
+          "evidence": "Two persistent knowledge paths are documented: user-authored CLAUDE.md files and auto memory.",
+          "sources": ["claude-code-memory"]
+        },
+        "subagents": {
+          "rating": "strong",
+          "evidence": "Custom subagents run with independent context windows, system prompts, tool access, and permissions.",
+          "sources": ["claude-code-subagents"]
+        },
+        "permissions": {
+          "rating": "strong",
+          "evidence": "Subagent docs describe independent permissions; broader Claude Code docs expose permission modes and hooks.",
+          "sources": ["claude-code-subagents", "claude-code-memory"]
+        }
+      }
+    },
+    {
+      "id": "codex",
+      "name": "OpenAI Codex",
+      "vendor": "OpenAI",
+      "surfaces": ["CLI", "IDE", "app", "cloud", "web"],
+      "features": {
+        "instruction_files": {
+          "rating": "strong",
+          "evidence": "AGENTS.md is the repository guidance surface; Codex also supports rules, custom prompts, and skills.",
+          "sources": ["openai-codex-manual"]
+        },
+        "context_assembly": {
+          "rating": "strong",
+          "evidence": "Skills use progressive disclosure and AGENTS.md files are discovered through an instruction chain.",
+          "sources": ["openai-codex-manual"]
+        },
+        "tool_protocol": {
+          "rating": "strong",
+          "evidence": "Codex exposes filesystem, shell, MCP, app connector, browser, and GitHub workflows across multiple surfaces.",
+          "sources": ["openai-codex-manual"]
+        },
+        "memory": {
+          "rating": "medium",
+          "evidence": "Memories are opt-in, stored locally under Codex home, and treated as generated state rather than enforced policy.",
+          "sources": ["openai-codex-manual"]
+        },
+        "subagents": {
+          "rating": "medium",
+          "evidence": "Subagent workflows are supported for explicit parallel exploration and summarization, with documented tradeoffs.",
+          "sources": ["openai-codex-manual"]
+        },
+        "permissions": {
+          "rating": "strong",
+          "evidence": "Permission profiles cover filesystem and network access, with explicit read/write/deny semantics.",
+          "sources": ["openai-codex-manual"]
+        }
+      }
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "vendor": "Anysphere",
+      "surfaces": ["editor", "CLI"],
+      "features": {
+        "instruction_files": {
+          "rating": "strong",
+          "evidence": "Project Rules, Team Rules, User Rules, and AGENTS.md are documented instruction surfaces.",
+          "sources": ["cursor-rules"]
+        },
+        "context_assembly": {
+          "rating": "medium",
+          "evidence": "Rules can be manually mentioned, always applied, intelligently applied by description, or scoped to file patterns.",
+          "sources": ["cursor-rules"]
+        },
+        "tool_protocol": {
+          "rating": "medium",
+          "evidence": "The documentation hub exposes Agent, MCP, Skills, and CLI as product capabilities.",
+          "sources": ["cursor-docs"]
+        },
+        "memory": {
+          "rating": "medium",
+          "evidence": "User Rules provide global preferences; persistent learned memory is less explicit in the public rules page than rule files.",
+          "sources": ["cursor-rules"]
+        },
+        "subagents": {
+          "rating": "limited",
+          "evidence": "The public docs emphasize Agent mode and rules; no first-class custom subagent surface comparable to Claude Code is established in the cited pages.",
+          "sources": ["cursor-docs"]
+        },
+        "permissions": {
+          "rating": "limited",
+          "evidence": "Rules and team policy are visible surfaces, but the cited public docs do not expose a detailed per-tool permission model.",
+          "sources": ["cursor-rules"]
+        }
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "instruction_files",
+      "label": "Durable instructions",
+      "question": "How are persistent project, user, and team instructions represented?"
+    },
+    {
+      "id": "context_assembly",
+      "label": "Context assembly",
+      "question": "How does the harness decide what enters the model context?"
+    },
+    {
+      "id": "tool_protocol",
+      "label": "Tool protocol",
+      "question": "Which external actions and tool schemas does the harness expose?"
+    },
+    {
+      "id": "memory",
+      "label": "Memory and personalization",
+      "question": "How does knowledge persist across sessions?"
+    },
+    {
+      "id": "subagents",
+      "label": "Subagent coordination",
+      "question": "Can the product isolate parallel or specialized agent work?"
+    },
+    {
+      "id": "permissions",
+      "label": "Permissions and safety",
+      "question": "How are tool and environment risks controlled?"
+    }
+  ]
+}

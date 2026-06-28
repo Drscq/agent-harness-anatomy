@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "id": "claude-code-overview",
+      "product": "Claude Code",
+      "title": "Claude Code overview",
+      "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+      "accessed": "2026-06-28",
+      "notes": "Describes Claude Code as an agentic coding tool that reads codebases, edits files, runs commands, and works across terminal, IDE, desktop, and browser surfaces."
+    },
+    {
+      "id": "claude-code-memory",
+      "product": "Claude Code",
+      "title": "How Claude remembers your project",
+      "url": "https://docs.anthropic.com/en/docs/claude-code/memory",
+      "accessed": "2026-06-28",
+      "notes": "Documents CLAUDE.md, .claude/rules, AGENTS.md compatibility, and auto memory behavior."
+    },
+    {
+      "id": "claude-code-subagents",
+      "product": "Claude Code",
+      "title": "Create custom subagents",
+      "url": "https://docs.anthropic.com/en/docs/claude-code/sub-agents",
+      "accessed": "2026-06-28",
+      "notes": "Documents specialized subagents with their own context windows, system prompts, tool access, and permissions."
+    },
+    {
+      "id": "openai-codex-manual",
+      "product": "OpenAI Codex",
+      "title": "Codex manual",
+      "url": "https://developers.openai.com/codex/codex-manual.md",
+      "accessed": "2026-06-28",
+      "notes": "Documents AGENTS.md, skills, MCP, permissions, memories, subagents, and Codex surfaces."
+    },
+    {
+      "id": "cursor-docs",
+      "product": "Cursor",
+      "title": "Cursor Docs",
+      "url": "https://cursor.com/docs",
+      "accessed": "2026-06-28",
+      "notes": "Official Cursor documentation hub covering Agent, Rules, MCP, Skills, and CLI."
+    },
+    {
+      "id": "cursor-rules",
+      "product": "Cursor",
+      "title": "Rules",
+      "url": "https://cursor.com/docs/rules",
+      "accessed": "2026-06-28",
+      "notes": "Documents Project Rules, Team Rules, User Rules, AGENTS.md support, and rule activation modes."
+    }
+  ]
+}
